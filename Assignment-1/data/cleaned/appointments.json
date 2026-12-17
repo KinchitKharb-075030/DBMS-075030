@@ -1,0 +1,1652 @@
+[
+  {
+    "_id": "A001",
+    "patientId": "P035",
+    "doctorId": "D11",
+    "appointmentDateTime": {
+      "$date": "2026-07-01T11:00:00Z"
+    },
+    "reason": "Joint stiffness",
+    "status": "Completed",
+    "fee": 700
+  },
+  {
+    "_id": "A002",
+    "patientId": "P013",
+    "doctorId": "D07",
+    "appointmentDateTime": {
+      "$date": "2026-07-01T11:00:00Z"
+    },
+    "reason": "Rash evaluation",
+    "status": "Completed",
+    "fee": 500
+  },
+  {
+    "_id": "A003",
+    "patientId": "P016",
+    "doctorId": "D11",
+    "appointmentDateTime": {
+      "$date": "2026-07-01T15:00:00Z"
+    },
+    "reason": "Back pain",
+    "status": "Cancelled",
+    "fee": 700
+  },
+  {
+    "_id": "A004",
+    "patientId": "P006",
+    "doctorId": "D13",
+    "appointmentDateTime": {
+      "$date": "2026-07-03T09:30:00Z"
+    },
+    "reason": "Numbness in hands",
+    "status": "Completed",
+    "fee": 1100
+  },
+  {
+    "_id": "A005",
+    "patientId": "P030",
+    "doctorId": "D14",
+    "appointmentDateTime": {
+      "$date": "2026-07-03T15:00:00Z"
+    },
+    "reason": "Sinus problem",
+    "status": "Completed",
+    "fee": 600
+  },
+  {
+    "_id": "A006",
+    "patientId": "P032",
+    "doctorId": "D12",
+    "appointmentDateTime": {
+      "$date": "2026-07-03T15:00:00Z"
+    },
+    "reason": "Stomach pain",
+    "status": "Cancelled",
+    "fee": 900
+  },
+  {
+    "_id": "A007",
+    "patientId": "P035",
+    "doctorId": "D05",
+    "appointmentDateTime": {
+      "$date": "2026-07-04T15:00:00Z"
+    },
+    "reason": "Heart checkup",
+    "status": "Completed",
+    "fee": 900
+  },
+  {
+    "_id": "A008",
+    "patientId": "P026",
+    "doctorId": "D03",
+    "appointmentDateTime": {
+      "$date": "2026-07-08T09:00:00Z"
+    },
+    "reason": "General health checkup",
+    "status": "Completed",
+    "fee": 300
+  },
+  {
+    "_id": "A009",
+    "patientId": "P028",
+    "doctorId": "D13",
+    "appointmentDateTime": {
+      "$date": "2026-07-08T10:00:00Z"
+    },
+    "reason": "Dizziness",
+    "status": "Completed",
+    "fee": 1100
+  },
+  {
+    "_id": "A010",
+    "patientId": "P016",
+    "doctorId": "D02",
+    "appointmentDateTime": {
+      "$date": "2026-07-08T10:30:00Z"
+    },
+    "reason": "Headache",
+    "status": "Completed",
+    "fee": 400
+  },
+  {
+    "_id": "A011",
+    "patientId": "P003",
+    "doctorId": "D09",
+    "appointmentDateTime": {
+      "$date": "2026-07-09T09:30:00Z"
+    },
+    "reason": "Vaccination consultation",
+    "status": "Cancelled",
+    "fee": 450
+  },
+  {
+    "_id": "A012",
+    "patientId": "P015",
+    "doctorId": "D06",
+    "appointmentDateTime": {
+      "$date": "2026-07-09T15:30:00Z"
+    },
+    "reason": "Acne consultation",
+    "status": "Completed",
+    "fee": 700
+  },
+  {
+    "_id": "A013",
+    "patientId": "P017",
+    "doctorId": "D11",
+    "appointmentDateTime": {
+      "$date": "2026-07-10T10:30:00Z"
+    },
+    "reason": "Shoulder pain",
+    "status": "Completed",
+    "fee": 700
+  },
+  {
+    "_id": "A014",
+    "patientId": "P035",
+    "doctorId": "D12",
+    "appointmentDateTime": {
+      "$date": "2026-07-13T10:00:00Z"
+    },
+    "reason": "Indigestion",
+    "status": "Completed",
+    "fee": 900
+  },
+  {
+    "_id": "A015",
+    "patientId": "P023",
+    "doctorId": "D11",
+    "appointmentDateTime": {
+      "$date": "2026-07-13T11:30:00Z"
+    },
+    "reason": "Back pain",
+    "status": "Completed",
+    "fee": 700
+  },
+  {
+    "_id": "A016",
+    "patientId": "P011",
+    "doctorId": "D05",
+    "appointmentDateTime": {
+      "$date": "2026-07-14T09:00:00Z"
+    },
+    "reason": "Chest discomfort",
+    "status": "Completed",
+    "fee": 900
+  },
+  {
+    "_id": "A017",
+    "patientId": "P025",
+    "doctorId": "D04",
+    "appointmentDateTime": {
+      "$date": "2026-07-15T11:00:00Z"
+    },
+    "reason": "Chest discomfort",
+    "status": "Completed",
+    "fee": 1200
+  },
+  {
+    "_id": "A018",
+    "patientId": "P009",
+    "doctorId": "D12",
+    "appointmentDateTime": {
+      "$date": "2026-07-15T15:00:00Z"
+    },
+    "reason": "Stomach pain",
+    "status": "Completed",
+    "fee": 900
+  },
+  {
+    "_id": "A019",
+    "patientId": "P007",
+    "doctorId": "D12",
+    "appointmentDateTime": {
+      "$date": "2026-07-21T10:30:00Z"
+    },
+    "reason": "Indigestion",
+    "status": "Completed",
+    "fee": 900
+  },
+  {
+    "_id": "A020",
+    "patientId": "P011",
+    "doctorId": "D07",
+    "appointmentDateTime": {
+      "$date": "2026-07-21T10:30:00Z"
+    },
+    "reason": "Acne consultation",
+    "status": "Completed",
+    "fee": 500
+  },
+  {
+    "_id": "A021",
+    "patientId": "P030",
+    "doctorId": "D09",
+    "appointmentDateTime": {
+      "$date": "2026-07-22T10:30:00Z"
+    },
+    "reason": "Child fever",
+    "status": "Cancelled",
+    "fee": 450
+  },
+  {
+    "_id": "A022",
+    "patientId": "P009",
+    "doctorId": "D15",
+    "appointmentDateTime": {
+      "$date": "2026-07-22T14:30:00Z"
+    },
+    "reason": "Stress counselling",
+    "status": "Completed",
+    "fee": 1000
+  },
+  {
+    "_id": "A023",
+    "patientId": "P005",
+    "doctorId": "D10",
+    "appointmentDateTime": {
+      "$date": "2026-07-24T10:00:00Z"
+    },
+    "reason": "Joint stiffness",
+    "status": "Completed",
+    "fee": 1000
+  },
+  {
+    "_id": "A024",
+    "patientId": "P007",
+    "doctorId": "D01",
+    "appointmentDateTime": {
+      "$date": "2026-08-01T14:00:00Z"
+    },
+    "reason": "Blood pressure review",
+    "status": "Completed",
+    "fee": 500
+  },
+  {
+    "_id": "A025",
+    "patientId": "P017",
+    "doctorId": "D04",
+    "appointmentDateTime": {
+      "$date": "2026-08-04T14:30:00Z"
+    },
+    "reason": "Chest discomfort",
+    "status": "Cancelled",
+    "fee": 1200
+  },
+  {
+    "_id": "A026",
+    "patientId": "P028",
+    "doctorId": "D06",
+    "appointmentDateTime": {
+      "$date": "2026-08-05T10:30:00Z"
+    },
+    "reason": "Acne consultation",
+    "status": "Completed",
+    "fee": 700
+  },
+  {
+    "_id": "A027",
+    "patientId": "P039",
+    "doctorId": "D05",
+    "appointmentDateTime": {
+      "$date": "2026-08-05T15:00:00Z"
+    },
+    "reason": "Chest discomfort",
+    "status": "Completed",
+    "fee": 900
+  },
+  {
+    "_id": "A028",
+    "patientId": "P033",
+    "doctorId": "D11",
+    "appointmentDateTime": {
+      "$date": "2026-08-07T10:30:00Z"
+    },
+    "reason": "Joint stiffness",
+    "status": "Completed",
+    "fee": 700
+  },
+  {
+    "_id": "A029",
+    "patientId": "P030",
+    "doctorId": "D08",
+    "appointmentDateTime": {
+      "$date": "2026-08-10T11:00:00Z"
+    },
+    "reason": "Child wellness checkup",
+    "status": "Completed",
+    "fee": 600
+  },
+  {
+    "_id": "A030",
+    "patientId": "P036",
+    "doctorId": "D12",
+    "appointmentDateTime": {
+      "$date": "2026-08-10T14:30:00Z"
+    },
+    "reason": "Indigestion",
+    "status": "Completed",
+    "fee": 900
+  },
+  {
+    "_id": "A031",
+    "patientId": "P004",
+    "doctorId": "D08",
+    "appointmentDateTime": {
+      "$date": "2026-08-12T09:30:00Z"
+    },
+    "reason": "Vaccination consultation",
+    "status": "Completed",
+    "fee": 600
+  },
+  {
+    "_id": "A032",
+    "patientId": "P012",
+    "doctorId": "D15",
+    "appointmentDateTime": {
+      "$date": "2026-08-13T14:00:00Z"
+    },
+    "reason": "Sleep problem",
+    "status": "Completed",
+    "fee": 1000
+  },
+  {
+    "_id": "A033",
+    "patientId": "P024",
+    "doctorId": "D04",
+    "appointmentDateTime": {
+      "$date": "2026-08-14T15:30:00Z"
+    },
+    "reason": "Heart checkup",
+    "status": "Cancelled",
+    "fee": 1200
+  },
+  {
+    "_id": "A034",
+    "patientId": "P014",
+    "doctorId": "D13",
+    "appointmentDateTime": {
+      "$date": "2026-08-15T11:00:00Z"
+    },
+    "reason": "Migraine",
+    "status": "Completed",
+    "fee": 1100
+  },
+  {
+    "_id": "A035",
+    "patientId": "P038",
+    "doctorId": "D05",
+    "appointmentDateTime": {
+      "$date": "2026-08-18T14:30:00Z"
+    },
+    "reason": "ECG follow-up",
+    "status": "Completed",
+    "fee": 900
+  },
+  {
+    "_id": "A036",
+    "patientId": "P006",
+    "doctorId": "D13",
+    "appointmentDateTime": {
+      "$date": "2026-08-21T15:30:00Z"
+    },
+    "reason": "Dizziness",
+    "status": "Completed",
+    "fee": 1100
+  },
+  {
+    "_id": "A037",
+    "patientId": "P007",
+    "doctorId": "D07",
+    "appointmentDateTime": {
+      "$date": "2026-08-24T14:30:00Z"
+    },
+    "reason": "Skin allergy",
+    "status": "Completed",
+    "fee": 500
+  },
+  {
+    "_id": "A038",
+    "patientId": "P019",
+    "doctorId": "D03",
+    "appointmentDateTime": {
+      "$date": "2026-08-26T11:00:00Z"
+    },
+    "reason": "Fever",
+    "status": "Completed",
+    "fee": 300
+  },
+  {
+    "_id": "A039",
+    "patientId": "P040",
+    "doctorId": "D11",
+    "appointmentDateTime": {
+      "$date": "2026-08-26T15:30:00Z"
+    },
+    "reason": "Back pain",
+    "status": "Completed",
+    "fee": 700
+  },
+  {
+    "_id": "A040",
+    "patientId": "P025",
+    "doctorId": "D01",
+    "appointmentDateTime": {
+      "$date": "2026-08-27T11:00:00Z"
+    },
+    "reason": "Seasonal flu",
+    "status": "Completed",
+    "fee": 500
+  },
+  {
+    "_id": "A041",
+    "patientId": "P015",
+    "doctorId": "D08",
+    "appointmentDateTime": {
+      "$date": "2026-08-31T11:30:00Z"
+    },
+    "reason": "Vaccination consultation",
+    "status": "Completed",
+    "fee": 600
+  },
+  {
+    "_id": "A042",
+    "patientId": "P014",
+    "doctorId": "D03",
+    "appointmentDateTime": {
+      "$date": "2026-09-01T10:30:00Z"
+    },
+    "reason": "Fever",
+    "status": "Completed",
+    "fee": 300
+  },
+  {
+    "_id": "A043",
+    "patientId": "P024",
+    "doctorId": "D02",
+    "appointmentDateTime": {
+      "$date": "2026-09-02T09:30:00Z"
+    },
+    "reason": "Headache",
+    "status": "Completed",
+    "fee": 400
+  },
+  {
+    "_id": "A044",
+    "patientId": "P006",
+    "doctorId": "D15",
+    "appointmentDateTime": {
+      "$date": "2026-09-02T15:00:00Z"
+    },
+    "reason": "Stress counselling",
+    "status": "Completed",
+    "fee": 1000
+  },
+  {
+    "_id": "A045",
+    "patientId": "P013",
+    "doctorId": "D13",
+    "appointmentDateTime": {
+      "$date": "2026-09-03T14:30:00Z"
+    },
+    "reason": "Dizziness",
+    "status": "Completed",
+    "fee": 1100
+  },
+  {
+    "_id": "A046",
+    "patientId": "P021",
+    "doctorId": "D07",
+    "appointmentDateTime": {
+      "$date": "2026-09-03T14:30:00Z"
+    },
+    "reason": "Skin allergy",
+    "status": "Completed",
+    "fee": 500
+  },
+  {
+    "_id": "A047",
+    "patientId": "P006",
+    "doctorId": "D15",
+    "appointmentDateTime": {
+      "$date": "2026-09-09T10:00:00Z"
+    },
+    "reason": "Sleep problem",
+    "status": "Completed",
+    "fee": 1000
+  },
+  {
+    "_id": "A048",
+    "patientId": "P036",
+    "doctorId": "D04",
+    "appointmentDateTime": {
+      "$date": "2026-09-09T10:00:00Z"
+    },
+    "reason": "Chest discomfort",
+    "status": "Cancelled",
+    "fee": 1200
+  },
+  {
+    "_id": "A049",
+    "patientId": "P004",
+    "doctorId": "D06",
+    "appointmentDateTime": {
+      "$date": "2026-09-09T11:00:00Z"
+    },
+    "reason": "Acne consultation",
+    "status": "Completed",
+    "fee": 700
+  },
+  {
+    "_id": "A050",
+    "patientId": "P022",
+    "doctorId": "D03",
+    "appointmentDateTime": {
+      "$date": "2026-09-10T10:00:00Z"
+    },
+    "reason": "Fever",
+    "status": "Completed",
+    "fee": 300
+  },
+  {
+    "_id": "A051",
+    "patientId": "P010",
+    "doctorId": "D05",
+    "appointmentDateTime": {
+      "$date": "2026-09-10T10:00:00Z"
+    },
+    "reason": "Chest discomfort",
+    "status": "Completed",
+    "fee": 900
+  },
+  {
+    "_id": "A052",
+    "patientId": "P022",
+    "doctorId": "D01",
+    "appointmentDateTime": {
+      "$date": "2026-09-12T10:30:00Z"
+    },
+    "reason": "Blood pressure review",
+    "status": "Completed",
+    "fee": 500
+  },
+  {
+    "_id": "A053",
+    "patientId": "P015",
+    "doctorId": "D09",
+    "appointmentDateTime": {
+      "$date": "2026-09-14T09:00:00Z"
+    },
+    "reason": "Vaccination consultation",
+    "status": "Completed",
+    "fee": 450
+  },
+  {
+    "_id": "A054",
+    "patientId": "P011",
+    "doctorId": "D01",
+    "appointmentDateTime": {
+      "$date": "2026-09-14T14:30:00Z"
+    },
+    "reason": "Fever",
+    "status": "Completed",
+    "fee": 500
+  },
+  {
+    "_id": "A055",
+    "patientId": "P038",
+    "doctorId": "D04",
+    "appointmentDateTime": {
+      "$date": "2026-09-16T10:30:00Z"
+    },
+    "reason": "Palpitations",
+    "status": "Completed",
+    "fee": 1200
+  },
+  {
+    "_id": "A056",
+    "patientId": "P005",
+    "doctorId": "D07",
+    "appointmentDateTime": {
+      "$date": "2026-09-17T14:30:00Z"
+    },
+    "reason": "Rash evaluation",
+    "status": "Completed",
+    "fee": 500
+  },
+  {
+    "_id": "A057",
+    "patientId": "P029",
+    "doctorId": "D02",
+    "appointmentDateTime": {
+      "$date": "2026-09-21T14:00:00Z"
+    },
+    "reason": "Blood pressure review",
+    "status": "Completed",
+    "fee": 400
+  },
+  {
+    "_id": "A058",
+    "patientId": "P005",
+    "doctorId": "D10",
+    "appointmentDateTime": {
+      "$date": "2026-09-22T10:00:00Z"
+    },
+    "reason": "Joint stiffness",
+    "status": "Cancelled",
+    "fee": 1000
+  },
+  {
+    "_id": "A059",
+    "patientId": "P036",
+    "doctorId": "D01",
+    "appointmentDateTime": {
+      "$date": "2026-09-22T11:30:00Z"
+    },
+    "reason": "General health checkup",
+    "status": "Completed",
+    "fee": 500
+  },
+  {
+    "_id": "A060",
+    "patientId": "P031",
+    "doctorId": "D02",
+    "appointmentDateTime": {
+      "$date": "2026-09-22T14:30:00Z"
+    },
+    "reason": "General health checkup",
+    "status": "Completed",
+    "fee": 400
+  },
+  {
+    "_id": "A061",
+    "patientId": "P015",
+    "doctorId": "D09",
+    "appointmentDateTime": {
+      "$date": "2026-09-22T15:30:00Z"
+    },
+    "reason": "Vaccination consultation",
+    "status": "Completed",
+    "fee": 450
+  },
+  {
+    "_id": "A062",
+    "patientId": "P007",
+    "doctorId": "D12",
+    "appointmentDateTime": {
+      "$date": "2026-09-24T10:30:00Z"
+    },
+    "reason": "Acidity",
+    "status": "Completed",
+    "fee": 900
+  },
+  {
+    "_id": "A063",
+    "patientId": "P018",
+    "doctorId": "D08",
+    "appointmentDateTime": {
+      "$date": "2026-09-24T14:30:00Z"
+    },
+    "reason": "Vaccination consultation",
+    "status": "Cancelled",
+    "fee": 600
+  },
+  {
+    "_id": "A064",
+    "patientId": "P023",
+    "doctorId": "D12",
+    "appointmentDateTime": {
+      "$date": "2026-09-25T15:00:00Z"
+    },
+    "reason": "Acidity",
+    "status": "Completed",
+    "fee": 900
+  },
+  {
+    "_id": "A065",
+    "patientId": "P006",
+    "doctorId": "D03",
+    "appointmentDateTime": {
+      "$date": "2026-09-26T10:30:00Z"
+    },
+    "reason": "Seasonal flu",
+    "status": "Completed",
+    "fee": 300
+  },
+  {
+    "_id": "A066",
+    "patientId": "P024",
+    "doctorId": "D15",
+    "appointmentDateTime": {
+      "$date": "2026-09-29T14:00:00Z"
+    },
+    "reason": "Stress counselling",
+    "status": "Cancelled",
+    "fee": 1000
+  },
+  {
+    "_id": "A067",
+    "patientId": "P018",
+    "doctorId": "D09",
+    "appointmentDateTime": {
+      "$date": "2026-09-30T15:30:00Z"
+    },
+    "reason": "Child fever",
+    "status": "Completed",
+    "fee": 450
+  },
+  {
+    "_id": "A068",
+    "patientId": "P016",
+    "doctorId": "D05",
+    "appointmentDateTime": {
+      "$date": "2026-10-01T09:30:00Z"
+    },
+    "reason": "Palpitations",
+    "status": "Completed",
+    "fee": 900
+  },
+  {
+    "_id": "A069",
+    "patientId": "P038",
+    "doctorId": "D11",
+    "appointmentDateTime": {
+      "$date": "2026-10-01T14:00:00Z"
+    },
+    "reason": "Shoulder pain",
+    "status": "Completed",
+    "fee": 700
+  },
+  {
+    "_id": "A070",
+    "patientId": "P018",
+    "doctorId": "D14",
+    "appointmentDateTime": {
+      "$date": "2026-10-02T09:30:00Z"
+    },
+    "reason": "Sore throat",
+    "status": "Completed",
+    "fee": 600
+  },
+  {
+    "_id": "A071",
+    "patientId": "P030",
+    "doctorId": "D08",
+    "appointmentDateTime": {
+      "$date": "2026-10-02T14:00:00Z"
+    },
+    "reason": "Child fever",
+    "status": "Completed",
+    "fee": 600
+  },
+  {
+    "_id": "A072",
+    "patientId": "P036",
+    "doctorId": "D01",
+    "appointmentDateTime": {
+      "$date": "2026-10-03T14:30:00Z"
+    },
+    "reason": "General health checkup",
+    "status": "Completed",
+    "fee": 500
+  },
+  {
+    "_id": "A073",
+    "patientId": "P038",
+    "doctorId": "D06",
+    "appointmentDateTime": {
+      "$date": "2026-10-05T09:30:00Z"
+    },
+    "reason": "Skin allergy",
+    "status": "Cancelled",
+    "fee": 700
+  },
+  {
+    "_id": "A074",
+    "patientId": "P030",
+    "doctorId": "D09",
+    "appointmentDateTime": {
+      "$date": "2026-10-05T09:30:00Z"
+    },
+    "reason": "Vaccination consultation",
+    "status": "Cancelled",
+    "fee": 450
+  },
+  {
+    "_id": "A075",
+    "patientId": "P001",
+    "doctorId": "D07",
+    "appointmentDateTime": {
+      "$date": "2026-10-05T15:30:00Z"
+    },
+    "reason": "Skin irritation",
+    "status": "Completed",
+    "fee": 500
+  },
+  {
+    "_id": "A076",
+    "patientId": "P028",
+    "doctorId": "D14",
+    "appointmentDateTime": {
+      "$date": "2026-10-06T11:30:00Z"
+    },
+    "reason": "Sore throat",
+    "status": "Completed",
+    "fee": 600
+  },
+  {
+    "_id": "A077",
+    "patientId": "P018",
+    "doctorId": "D14",
+    "appointmentDateTime": {
+      "$date": "2026-10-10T10:30:00Z"
+    },
+    "reason": "Sore throat",
+    "status": "Completed",
+    "fee": 600
+  },
+  {
+    "_id": "A078",
+    "patientId": "P001",
+    "doctorId": "D14",
+    "appointmentDateTime": {
+      "$date": "2026-10-12T14:00:00Z"
+    },
+    "reason": "Sinus problem",
+    "status": "Cancelled",
+    "fee": 600
+  },
+  {
+    "_id": "A079",
+    "patientId": "P006",
+    "doctorId": "D10",
+    "appointmentDateTime": {
+      "$date": "2026-10-14T14:30:00Z"
+    },
+    "reason": "Shoulder pain",
+    "status": "Completed",
+    "fee": 1000
+  },
+  {
+    "_id": "A080",
+    "patientId": "P037",
+    "doctorId": "D02",
+    "appointmentDateTime": {
+      "$date": "2026-10-14T15:00:00Z"
+    },
+    "reason": "General health checkup",
+    "status": "Cancelled",
+    "fee": 400
+  },
+  {
+    "_id": "A081",
+    "patientId": "P037",
+    "doctorId": "D13",
+    "appointmentDateTime": {
+      "$date": "2026-10-19T09:30:00Z"
+    },
+    "reason": "Dizziness",
+    "status": "Completed",
+    "fee": 1100
+  },
+  {
+    "_id": "A082",
+    "patientId": "P021",
+    "doctorId": "D12",
+    "appointmentDateTime": {
+      "$date": "2026-10-21T14:00:00Z"
+    },
+    "reason": "Stomach pain",
+    "status": "Cancelled",
+    "fee": 900
+  },
+  {
+    "_id": "A083",
+    "patientId": "P027",
+    "doctorId": "D06",
+    "appointmentDateTime": {
+      "$date": "2026-10-22T09:00:00Z"
+    },
+    "reason": "Acne consultation",
+    "status": "Cancelled",
+    "fee": 700
+  },
+  {
+    "_id": "A084",
+    "patientId": "P023",
+    "doctorId": "D12",
+    "appointmentDateTime": {
+      "$date": "2026-10-22T14:30:00Z"
+    },
+    "reason": "Acidity",
+    "status": "Cancelled",
+    "fee": 900
+  },
+  {
+    "_id": "A085",
+    "patientId": "P035",
+    "doctorId": "D04",
+    "appointmentDateTime": {
+      "$date": "2026-10-23T14:30:00Z"
+    },
+    "reason": "Chest discomfort",
+    "status": "Completed",
+    "fee": 1200
+  },
+  {
+    "_id": "A086",
+    "patientId": "P035",
+    "doctorId": "D02",
+    "appointmentDateTime": {
+      "$date": "2026-10-23T15:30:00Z"
+    },
+    "reason": "Fever",
+    "status": "Completed",
+    "fee": 400
+  },
+  {
+    "_id": "A087",
+    "patientId": "P015",
+    "doctorId": "D06",
+    "appointmentDateTime": {
+      "$date": "2026-10-26T15:30:00Z"
+    },
+    "reason": "Skin irritation",
+    "status": "Completed",
+    "fee": 700
+  },
+  {
+    "_id": "A088",
+    "patientId": "P002",
+    "doctorId": "D04",
+    "appointmentDateTime": {
+      "$date": "2026-10-28T09:00:00Z"
+    },
+    "reason": "Heart checkup",
+    "status": "Completed",
+    "fee": 1200
+  },
+  {
+    "_id": "A089",
+    "patientId": "P027",
+    "doctorId": "D06",
+    "appointmentDateTime": {
+      "$date": "2026-10-30T14:30:00Z"
+    },
+    "reason": "Acne consultation",
+    "status": "Completed",
+    "fee": 700
+  },
+  {
+    "_id": "A090",
+    "patientId": "P023",
+    "doctorId": "D02",
+    "appointmentDateTime": {
+      "$date": "2026-10-30T14:30:00Z"
+    },
+    "reason": "General health checkup",
+    "status": "Completed",
+    "fee": 400
+  },
+  {
+    "_id": "A091",
+    "patientId": "P028",
+    "doctorId": "D15",
+    "appointmentDateTime": {
+      "$date": "2026-10-31T10:30:00Z"
+    },
+    "reason": "Stress counselling",
+    "status": "Completed",
+    "fee": 1000
+  },
+  {
+    "_id": "A092",
+    "patientId": "P032",
+    "doctorId": "D10",
+    "appointmentDateTime": {
+      "$date": "2026-11-02T09:00:00Z"
+    },
+    "reason": "Joint stiffness",
+    "status": "Completed",
+    "fee": 1000
+  },
+  {
+    "_id": "A093",
+    "patientId": "P014",
+    "doctorId": "D05",
+    "appointmentDateTime": {
+      "$date": "2026-11-03T11:00:00Z"
+    },
+    "reason": "ECG follow-up",
+    "status": "Completed",
+    "fee": 900
+  },
+  {
+    "_id": "A094",
+    "patientId": "P011",
+    "doctorId": "D01",
+    "appointmentDateTime": {
+      "$date": "2026-11-03T14:30:00Z"
+    },
+    "reason": "Headache",
+    "status": "Completed",
+    "fee": 500
+  },
+  {
+    "_id": "A095",
+    "patientId": "P018",
+    "doctorId": "D09",
+    "appointmentDateTime": {
+      "$date": "2026-11-03T15:00:00Z"
+    },
+    "reason": "Child fever",
+    "status": "Completed",
+    "fee": 450
+  },
+  {
+    "_id": "A096",
+    "patientId": "P034",
+    "doctorId": "D10",
+    "appointmentDateTime": {
+      "$date": "2026-11-04T09:30:00Z"
+    },
+    "reason": "Back pain",
+    "status": "Completed",
+    "fee": 1000
+  },
+  {
+    "_id": "A097",
+    "patientId": "P014",
+    "doctorId": "D10",
+    "appointmentDateTime": {
+      "$date": "2026-11-06T09:30:00Z"
+    },
+    "reason": "Shoulder pain",
+    "status": "Cancelled",
+    "fee": 1000
+  },
+  {
+    "_id": "A098",
+    "patientId": "P008",
+    "doctorId": "D10",
+    "appointmentDateTime": {
+      "$date": "2026-11-07T15:30:00Z"
+    },
+    "reason": "Back pain",
+    "status": "Completed",
+    "fee": 1000
+  },
+  {
+    "_id": "A099",
+    "patientId": "P026",
+    "doctorId": "D13",
+    "appointmentDateTime": {
+      "$date": "2026-11-10T09:00:00Z"
+    },
+    "reason": "Numbness in hands",
+    "status": "Completed",
+    "fee": 1100
+  },
+  {
+    "_id": "A100",
+    "patientId": "P013",
+    "doctorId": "D07",
+    "appointmentDateTime": {
+      "$date": "2026-11-10T15:30:00Z"
+    },
+    "reason": "Rash evaluation",
+    "status": "Completed",
+    "fee": 500
+  },
+  {
+    "_id": "A101",
+    "patientId": "P015",
+    "doctorId": "D14",
+    "appointmentDateTime": {
+      "$date": "2026-11-11T10:00:00Z"
+    },
+    "reason": "Sore throat",
+    "status": "Completed",
+    "fee": 600
+  },
+  {
+    "_id": "A102",
+    "patientId": "P024",
+    "doctorId": "D03",
+    "appointmentDateTime": {
+      "$date": "2026-11-11T15:00:00Z"
+    },
+    "reason": "Headache",
+    "status": "Completed",
+    "fee": 300
+  },
+  {
+    "_id": "A103",
+    "patientId": "P021",
+    "doctorId": "D14",
+    "appointmentDateTime": {
+      "$date": "2026-11-13T11:30:00Z"
+    },
+    "reason": "Sinus problem",
+    "status": "Cancelled",
+    "fee": 600
+  },
+  {
+    "_id": "A104",
+    "patientId": "P010",
+    "doctorId": "D13",
+    "appointmentDateTime": {
+      "$date": "2026-11-14T10:00:00Z"
+    },
+    "reason": "Numbness in hands",
+    "status": "Completed",
+    "fee": 1100
+  },
+  {
+    "_id": "A105",
+    "patientId": "P026",
+    "doctorId": "D02",
+    "appointmentDateTime": {
+      "$date": "2026-11-14T11:30:00Z"
+    },
+    "reason": "Seasonal flu",
+    "status": "Completed",
+    "fee": 400
+  },
+  {
+    "_id": "A106",
+    "patientId": "P038",
+    "doctorId": "D01",
+    "appointmentDateTime": {
+      "$date": "2026-11-14T15:30:00Z"
+    },
+    "reason": "Fever",
+    "status": "Cancelled",
+    "fee": 500
+  },
+  {
+    "_id": "A107",
+    "patientId": "P003",
+    "doctorId": "D08",
+    "appointmentDateTime": {
+      "$date": "2026-11-17T10:00:00Z"
+    },
+    "reason": "Child fever",
+    "status": "Cancelled",
+    "fee": 600
+  },
+  {
+    "_id": "A108",
+    "patientId": "P008",
+    "doctorId": "D13",
+    "appointmentDateTime": {
+      "$date": "2026-11-18T10:30:00Z"
+    },
+    "reason": "Migraine",
+    "status": "Completed",
+    "fee": 1100
+  },
+  {
+    "_id": "A109",
+    "patientId": "P025",
+    "doctorId": "D05",
+    "appointmentDateTime": {
+      "$date": "2026-11-18T14:30:00Z"
+    },
+    "reason": "Chest discomfort",
+    "status": "Completed",
+    "fee": 900
+  },
+  {
+    "_id": "A110",
+    "patientId": "P039",
+    "doctorId": "D05",
+    "appointmentDateTime": {
+      "$date": "2026-11-20T09:00:00Z"
+    },
+    "reason": "Palpitations",
+    "status": "Cancelled",
+    "fee": 900
+  },
+  {
+    "_id": "A111",
+    "patientId": "P024",
+    "doctorId": "D07",
+    "appointmentDateTime": {
+      "$date": "2026-11-23T09:00:00Z"
+    },
+    "reason": "Rash evaluation",
+    "status": "Completed",
+    "fee": 500
+  },
+  {
+    "_id": "A112",
+    "patientId": "P002",
+    "doctorId": "D10",
+    "appointmentDateTime": {
+      "$date": "2026-11-23T10:30:00Z"
+    },
+    "reason": "Knee pain",
+    "status": "Completed",
+    "fee": 1000
+  },
+  {
+    "_id": "A113",
+    "patientId": "P026",
+    "doctorId": "D13",
+    "appointmentDateTime": {
+      "$date": "2026-11-24T09:30:00Z"
+    },
+    "reason": "Numbness in hands",
+    "status": "Cancelled",
+    "fee": 1100
+  },
+  {
+    "_id": "A114",
+    "patientId": "P039",
+    "doctorId": "D10",
+    "appointmentDateTime": {
+      "$date": "2026-11-24T09:30:00Z"
+    },
+    "reason": "Knee pain",
+    "status": "Completed",
+    "fee": 1000
+  },
+  {
+    "_id": "A115",
+    "patientId": "P007",
+    "doctorId": "D15",
+    "appointmentDateTime": {
+      "$date": "2026-11-24T09:30:00Z"
+    },
+    "reason": "Sleep problem",
+    "status": "Completed",
+    "fee": 1000
+  },
+  {
+    "_id": "A116",
+    "patientId": "P025",
+    "doctorId": "D07",
+    "appointmentDateTime": {
+      "$date": "2026-11-25T11:00:00Z"
+    },
+    "reason": "Rash evaluation",
+    "status": "Completed",
+    "fee": 500
+  },
+  {
+    "_id": "A117",
+    "patientId": "P021",
+    "doctorId": "D11",
+    "appointmentDateTime": {
+      "$date": "2026-11-25T14:30:00Z"
+    },
+    "reason": "Knee pain",
+    "status": "Completed",
+    "fee": 700
+  },
+  {
+    "_id": "A118",
+    "patientId": "P010",
+    "doctorId": "D01",
+    "appointmentDateTime": {
+      "$date": "2026-11-30T09:30:00Z"
+    },
+    "reason": "Fever",
+    "status": "Cancelled",
+    "fee": 500
+  },
+  {
+    "_id": "A119",
+    "patientId": "P029",
+    "doctorId": "D04",
+    "appointmentDateTime": {
+      "$date": "2026-12-02T11:30:00Z"
+    },
+    "reason": "ECG follow-up",
+    "status": "Completed",
+    "fee": 1200
+  },
+  {
+    "_id": "A120",
+    "patientId": "P018",
+    "doctorId": "D06",
+    "appointmentDateTime": {
+      "$date": "2026-12-08T10:30:00Z"
+    },
+    "reason": "Acne consultation",
+    "status": "Completed",
+    "fee": 700
+  },
+  {
+    "_id": "A121",
+    "patientId": "P018",
+    "doctorId": "D14",
+    "appointmentDateTime": {
+      "$date": "2026-12-09T09:00:00Z"
+    },
+    "reason": "Ear pain",
+    "status": "Completed",
+    "fee": 600
+  },
+  {
+    "_id": "A122",
+    "patientId": "P015",
+    "doctorId": "D08",
+    "appointmentDateTime": {
+      "$date": "2026-12-09T09:00:00Z"
+    },
+    "reason": "Vaccination consultation",
+    "status": "Cancelled",
+    "fee": 600
+  },
+  {
+    "_id": "A123",
+    "patientId": "P022",
+    "doctorId": "D03",
+    "appointmentDateTime": {
+      "$date": "2026-12-10T09:00:00Z"
+    },
+    "reason": "Blood pressure review",
+    "status": "Completed",
+    "fee": 300
+  },
+  {
+    "_id": "A124",
+    "patientId": "P008",
+    "doctorId": "D12",
+    "appointmentDateTime": {
+      "$date": "2026-12-10T11:00:00Z"
+    },
+    "reason": "Indigestion",
+    "status": "Completed",
+    "fee": 900
+  },
+  {
+    "_id": "A125",
+    "patientId": "P011",
+    "doctorId": "D15",
+    "appointmentDateTime": {
+      "$date": "2026-12-11T09:00:00Z"
+    },
+    "reason": "Sleep problem",
+    "status": "Completed",
+    "fee": 1000
+  },
+  {
+    "_id": "A126",
+    "patientId": "P019",
+    "doctorId": "D05",
+    "appointmentDateTime": {
+      "$date": "2026-12-12T09:00:00Z"
+    },
+    "reason": "Heart checkup",
+    "status": "Completed",
+    "fee": 900
+  },
+  {
+    "_id": "A127",
+    "patientId": "P020",
+    "doctorId": "D01",
+    "appointmentDateTime": {
+      "$date": "2026-12-12T11:00:00Z"
+    },
+    "reason": "Seasonal flu",
+    "status": "Completed",
+    "fee": 500
+  },
+  {
+    "_id": "A128",
+    "patientId": "P003",
+    "doctorId": "D08",
+    "appointmentDateTime": {
+      "$date": "2026-12-16T09:00:00Z"
+    },
+    "reason": "Vaccination consultation",
+    "status": "Completed",
+    "fee": 600
+  },
+  {
+    "_id": "A129",
+    "patientId": "P039",
+    "doctorId": "D12",
+    "appointmentDateTime": {
+      "$date": "2026-12-17T11:00:00Z"
+    },
+    "reason": "Acidity",
+    "status": "Scheduled",
+    "fee": 900
+  },
+  {
+    "_id": "A130",
+    "patientId": "P014",
+    "doctorId": "D04",
+    "appointmentDateTime": {
+      "$date": "2026-12-18T14:00:00Z"
+    },
+    "reason": "ECG follow-up",
+    "status": "Scheduled",
+    "fee": 1200
+  },
+  {
+    "_id": "A131",
+    "patientId": "P002",
+    "doctorId": "D04",
+    "appointmentDateTime": {
+      "$date": "2026-12-19T15:30:00Z"
+    },
+    "reason": "Palpitations",
+    "status": "Cancelled",
+    "fee": 1200
+  },
+  {
+    "_id": "A132",
+    "patientId": "P037",
+    "doctorId": "D10",
+    "appointmentDateTime": {
+      "$date": "2026-12-21T11:00:00Z"
+    },
+    "reason": "Joint stiffness",
+    "status": "Scheduled",
+    "fee": 1000
+  },
+  {
+    "_id": "A133",
+    "patientId": "P014",
+    "doctorId": "D04",
+    "appointmentDateTime": {
+      "$date": "2026-12-21T15:30:00Z"
+    },
+    "reason": "Heart checkup",
+    "status": "Scheduled",
+    "fee": 1200
+  },
+  {
+    "_id": "A134",
+    "patientId": "P016",
+    "doctorId": "D03",
+    "appointmentDateTime": {
+      "$date": "2026-12-22T09:00:00Z"
+    },
+    "reason": "Blood pressure review",
+    "status": "Cancelled",
+    "fee": 300
+  },
+  {
+    "_id": "A135",
+    "patientId": "P018",
+    "doctorId": "D06",
+    "appointmentDateTime": {
+      "$date": "2026-12-22T14:30:00Z"
+    },
+    "reason": "Acne consultation",
+    "status": "Scheduled",
+    "fee": 700
+  },
+  {
+    "_id": "A136",
+    "patientId": "P009",
+    "doctorId": "D02",
+    "appointmentDateTime": {
+      "$date": "2026-12-24T10:30:00Z"
+    },
+    "reason": "Headache",
+    "status": "Scheduled",
+    "fee": 400
+  },
+  {
+    "_id": "A137",
+    "patientId": "P033",
+    "doctorId": "D15",
+    "appointmentDateTime": {
+      "$date": "2026-12-28T10:30:00Z"
+    },
+    "reason": "Sleep problem",
+    "status": "Scheduled",
+    "fee": 1000
+  },
+  {
+    "_id": "A138",
+    "patientId": "P005",
+    "doctorId": "D13",
+    "appointmentDateTime": {
+      "$date": "2026-12-29T11:30:00Z"
+    },
+    "reason": "Dizziness",
+    "status": "Scheduled",
+    "fee": 1100
+  },
+  {
+    "_id": "A139",
+    "patientId": "P017",
+    "doctorId": "D03",
+    "appointmentDateTime": {
+      "$date": "2026-12-29T15:30:00Z"
+    },
+    "reason": "Fever",
+    "status": "Cancelled",
+    "fee": 300
+  },
+  {
+    "_id": "A140",
+    "patientId": "P017",
+    "doctorId": "D14",
+    "appointmentDateTime": {
+      "$date": "2026-12-30T14:00:00Z"
+    },
+    "reason": "Sore throat",
+    "status": "Scheduled",
+    "fee": 600
+  },
+  {
+    "_id": "A141",
+    "patientId": "P035",
+    "doctorId": "D02",
+    "appointmentDateTime": {
+      "$date": "2027-01-08T14:00:00Z"
+    },
+    "reason": "General health checkup",
+    "status": "Scheduled",
+    "fee": 400
+  },
+  {
+    "_id": "A142",
+    "patientId": "P002",
+    "doctorId": "D11",
+    "appointmentDateTime": {
+      "$date": "2027-01-09T14:30:00Z"
+    },
+    "reason": "Knee pain",
+    "status": "Scheduled",
+    "fee": 700
+  },
+  {
+    "_id": "A143",
+    "patientId": "P036",
+    "doctorId": "D04",
+    "appointmentDateTime": {
+      "$date": "2027-01-11T09:30:00Z"
+    },
+    "reason": "Heart checkup",
+    "status": "Scheduled",
+    "fee": 1200
+  },
+  {
+    "_id": "A144",
+    "patientId": "P040",
+    "doctorId": "D11",
+    "appointmentDateTime": {
+      "$date": "2027-01-11T11:00:00Z"
+    },
+    "reason": "Joint stiffness",
+    "status": "Scheduled",
+    "fee": 700
+  },
+  {
+    "_id": "A145",
+    "patientId": "P015",
+    "doctorId": "D06",
+    "appointmentDateTime": {
+      "$date": "2027-01-11T15:00:00Z"
+    },
+    "reason": "Skin irritation",
+    "status": "Scheduled",
+    "fee": 700
+  },
+  {
+    "_id": "A146",
+    "patientId": "P015",
+    "doctorId": "D07",
+    "appointmentDateTime": {
+      "$date": "2027-01-13T09:30:00Z"
+    },
+    "reason": "Skin allergy",
+    "status": "Scheduled",
+    "fee": 500
+  },
+  {
+    "_id": "A147",
+    "patientId": "P003",
+    "doctorId": "D06",
+    "appointmentDateTime": {
+      "$date": "2027-01-13T15:00:00Z"
+    },
+    "reason": "Skin irritation",
+    "status": "Scheduled",
+    "fee": 700
+  },
+  {
+    "_id": "A148",
+    "patientId": "P019",
+    "doctorId": "D07",
+    "appointmentDateTime": {
+      "$date": "2027-01-13T15:30:00Z"
+    },
+    "reason": "Skin allergy",
+    "status": "Scheduled",
+    "fee": 500
+  },
+  {
+    "_id": "A149",
+    "patientId": "P003",
+    "doctorId": "D09",
+    "appointmentDateTime": {
+      "$date": "2027-01-14T15:30:00Z"
+    },
+    "reason": "Child fever",
+    "status": "Scheduled",
+    "fee": 450
+  },
+  {
+    "_id": "A150",
+    "patientId": "P025",
+    "doctorId": "D03",
+    "appointmentDateTime": {
+      "$date": "2027-01-16T11:00:00Z"
+    },
+    "reason": "Fever",
+    "status": "Scheduled",
+    "fee": 300
+  }
+]

@@ -1,0 +1,16 @@
+_id,name,specialization,experience,consultationFee
+D01,Dr. Rajesh Khanna,General Physician,18,500
+D02,Dr. Sunita Verma,General Physician,12,400
+D03,Dr. Imran Sheikh,General Physician,6,300
+D04,Dr. Anil Mehra,Cardiologist,22,1200
+D05,Dr. Priya Nair,Cardiologist,9,900
+D06,Dr. Neha Kapoor,Dermatologist,11,700
+D07,Dr. Rohit Malhotra,Dermatologist,5,500
+D08,Dr. Kavita Iyer,Pediatrician,15,600
+D09,Dr. Sanjay Gupta,Pediatrician,8,450
+D10,Dr. Vikram Singh,Orthopedic,20,1000
+D11,Dr. Aarti Deshmukh,Orthopedic,7,700
+D12,Dr. Manoj Tiwari,Gastroenterologist,14,900
+D13,Dr. Deepa Menon,Neurologist,16,1100
+D14,Dr. Faisal Ahmed,ENT,10,600
+D15,Dr. Pooja Bansal,Psychiatrist,13,1000

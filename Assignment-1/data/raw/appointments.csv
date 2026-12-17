@@ -1,0 +1,154 @@
+_id,patientId,doctorId,appointmentDateTime,reason,status,fee
+A001,P035,D11,2026-07-01 11:00,Joint stiffness,Completed,700
+A002,P013,D07,2026-07-01 11:00,Rash evaluation,Completed,500
+A003,P016,D11,2026-07-01 15:00,Back pain,Cancelled,700
+A004,P006,D13,03/07/2026 09:30,Numbness in hands,Completed,1100
+A005,P030,D14,2026-07-03 15:00,Sinus problem,Completed,600
+A006,P032,D12,2026-07-03 15:00,Stomach pain,Cancelled,900
+A007,P035,D05,2026-07-04 15:00,Heart checkup,Completed,900
+A008,P026,D03,2026-07-08 09:00,General health checkup,Completed,300
+A009,P028,D13,2026-07-08 10:00,Dizziness,Completed,1100
+A010,P016,D02,2026-07-08 10:30,Headache,completed,400
+A011,P003,D09,2026-07-09 09:30,Vaccination consultation,Cancelled,450
+A012,P015,D06,2026-07-09 15:30,Acne consultation,Completed,700
+A013,P017,D11,2026-07-10 10:30,Shoulder pain,Completed,700
+A014,P035,D12,2026-07-13 10:00,Indigestion,Completed,900
+A015,P023,D11,2026-07-13 11:30,Back pain,Completed,700
+A016,P011,D05,2026-07-14 09:00,Chest discomfort,Completed,900
+A017,P025,D04,2026-07-15 11:00,Chest discomfort,Completed,1200
+A018,P009,D12,2026-07-15 15:00,Stomach pain,Completed,900
+A019,P007,D12,2026-07-21 10:30,Indigestion,Completed,900
+A020,P11,D07,2026-07-21 10:30,Acne consultation,Completed,500
+A021,P030,D09,2026-07-22 10:30,Child fever,Cancelled,450
+A022,P009,D15,2026-07-22 14:30,Stress counselling,Completed,1000
+A023,P005,D10,2026-07-24 10:00,Joint stiffness,Completed,1000
+A024,P007,D01,2026-08-01 14:00,Blood pressure review,Completed,500
+A025,P017,D04,2026-08-04 14:30,Chest discomfort,Cancelled,1200
+A026,P028,D06,2026-08-05 10:30,Acne consultation,Completed,Rs 700
+A027,P039,D05,2026-08-05 15:00,Chest discomfort,Completed,900
+A028,P033,D11,2026-08-07 10:30,Joint stiffness,Completed,700
+A029,P030,D08,2026-08-10 11:00,Child wellness checkup,Completed,600
+A030,P036,D12,2026-08-10 14:30,Indigestion,Completed,900
+A031,P004,D08,2026-08-12 09:30,Vaccination consultation,Completed,600
+A032,P012,D15,2026-08-13 14:00,Sleep problem,Completed,1000
+A033,P024,D04,2026-08-14 15:30,Heart checkup,cancelled,1200
+A034,P014,D13,2026-08-15 11:00,Migraine,Completed,1100
+A035,P038,D05,2026-08-18 14:30,ECG follow-up,Completed,900
+A036,P006,D13,2026-08-21 15:30,Dizziness,Completed,1100
+A037,P007,D07,24/08/2026 14:30,Skin allergy,Completed,500
+A038,P019,D03,2026-08-26 11:00,Fever,Completed,300
+A039,P040,D11,2026-08-26 15:30,Back pain,completed,700
+A040,P25,D01,2026-08-27 11:00,Seasonal flu,Completed,500
+A041,P015,D08,2026-08-31 11:30,Vaccination consultation,Completed,600
+A042,P014,D03,2026-09-01 10:30,Fever,Completed,300
+A043,P024,D02,2026-09-02 09:30,Headache,Completed,400
+A044,P006,D15,2026-09-02 15:00,Stress counselling,Completed,1000
+A045,P013,D13,2026-09-03 14:30,Dizziness,Completed,1100
+A046,P021,D07,2026-09-03 14:30,Skin allergy,Completed,500
+A047,P006,D15,2026-09-09 10:00,Sleep problem,Completed,1000
+A048,P036,D04,2026-09-09 10:00,Chest discomfort,Cancelled,1200
+A049,P004,D06,2026-09-09 11:00,Acne consultation,Completed,700
+A050,P022,D03,2026-09-10 10:00,Fever,Completed,300
+A051,P010,D05,2026-09-10 10:00,Chest discomfort,Completed,900
+A052,P022,D01,2026-09-12 10:30,Blood pressure review,Completed,500
+A053,P015,D09,2026-09-14 09:00,Vaccination consultation,Completed,450
+A054,P011,D01,2026-09-14 14:30,Fever,Completed,500
+A055,P038,D04,2026-09-16 10:30,Palpitations,Completed,1200
+A056,P005,D07,2026-09-17 14:30,Rash evaluation,Completed,500
+A057,P029,D02,2026-09-21 14:00,Blood pressure review,Completed,400
+A058,P005,D10,2026-09-22 10:00,Joint stiffness,Cancelled,1000
+A059,P036,D01,2026-09-22 11:30,General health checkup,Completed,500
+A060,P031,D02,2026-09-22 14:30,General health checkup,Completed,400
+A061,P015,D09,2026-09-22 15:30,Vaccination consultation,Completed,450
+A062,P007,D12,2026-09-24 10:30,Acidity,Completed,900
+A063,P018,D08,2026-09-24 14:30,Vaccination consultation,Cancelled,600
+A064,P023,D12,2026-09-25 15:00,Acidity,Completed,900
+A065,P006,D03,2026-09-26 10:30,Seasonal flu,Completed,300
+A066,P024,D15,2026-09-29 14:00,Stress counselling,Cancelled,1000
+A067,P018,D09,2026-09-30 15:30,Child fever,Completed,450
+A068,P016,D05,2026-10-01 09:30,Palpitations,Completed,900
+A069,P038,D11,2026-10-01 14:00,Shoulder pain,Completed,700
+A070,P018,D14,2026-10-02 09:30,Sore throat,Completed,600
+A071,P030,D08,2026-10-02 14:00,Child fever,Completed,600
+A072,P036,D01,2026-10-03 14:30,General health checkup,Completed,500
+A073,P038,D06,2026-10-05 09:30,Skin allergy,Cancelled,700
+A074,P030,D09,2026-10-05 09:30,Vaccination consultation,Cancelled,450
+A075,P001,D07,2026-10-05 15:30,Skin irritation,Completed,500
+A076,P028,D14,2026-10-06 11:30,Sore throat,Completed,600
+A076,P028,D14,2026-10-06 11:30,Sore throat,Completed,600
+A077,P018,D14,2026-10-10 10:30,Sore throat,Completed,600
+A078,P001,D14,2026-10-12 14:00,Sinus problem,Cancelled,600
+A079,P006,D10,2026-10-14 14:30,Shoulder pain,Completed,1000
+A080,P037,D02,2026-10-14 15:00,General health checkup,Cancelled,400
+A081,P037,D13,2026-10-19 09:30,Dizziness,Completed,1100
+A082,P021,D12,2026-10-21 14:00,Stomach pain,Cancelled,900
+A083,P027,D06,2026-10-22 09:00,Acne consultation,Cancelled,700
+A084,P023,D12,2026-10-22 14:30,Acidity,Cancelled,900
+A085,P035,D04,2026-10-23 14:30,Chest discomfort,Completed,Rs 1200
+A086,P035,D02,2026-10-23 15:30,Fever,Completed,400
+A087,P015,D06,2026-10-26 15:30,Skin irritation,Completed,700
+A088,P002,D04,2026-10-28 09:00,Heart checkup,Completed,1200
+A089,P027,D06,2026-10-30 14:30,Acne consultation,Completed,700
+A090,P023,D02,2026-10-30 14:30,General health checkup,Completed,400
+A091,P028,D15,2026-10-31 10:30,Stress counselling,Completed,1000
+A092,P032,D10,2026-11-02 09:00,Joint stiffness,Completed,1000
+A093,P014,D05,2026-11-03 11:00,ECG follow-up,Completed,900
+A094,P011,D01,2026-11-03 14:30,Headache,Completed,500
+A095,P018,D09,2026-11-03 15:00,Child fever,Completed,450
+A096,P034,D10,2026-11-04 09:30,Back pain,Completed,1000
+A096,P034,D10,2026-11-04 09:30,Back pain,Completed,1000
+A097,P014,D10,2026-11-06 09:30,Shoulder pain,Cancelled,1000
+A098,P008,D10,2026-11-07 15:30,Back pain,Completed,1000
+A099,P026,D13,2026-11-10 09:00,Numbness in hands,completed,1100
+A100,P013,D07,2026-11-10 15:30,Rash evaluation,Completed,500
+A101,P015,D14,2026-11-11 10:00,Sore throat,Completed,600
+A102,P024,D03,2026-11-11 15:00,Headache,Completed,300
+A103,P021,D14,2026-11-13 11:30,Sinus problem,Cancelled,600
+A104,P010,D13,2026-11-14 10:00,Numbness in hands,Completed,1100
+A105,P26,D02,2026-11-14 11:30,Seasonal flu,Completed,400
+A106,P038,D01,2026-11-14 15:30,Fever,Cancelled,500
+A107,P003,D08,2026-11-17 10:00,Child fever,Cancelled,600
+A108,P008,D13,2026-11-18 10:30,Migraine,Completed,1100
+A109,P025,D05,2026-11-18 14:30,Chest discomfort,Completed,900
+A110,P039,D05,2026-11-20 09:00,Palpitations,Cancelled,900
+A111,P024,D07,2026-11-23 09:00,Rash evaluation,Completed,500
+A112,P002,D10,2026-11-23 10:30,Knee pain,Completed,1000
+A113,P026,D13,2026-11-24 09:30,Numbness in hands,Cancelled,Rs 1100
+A114,P039,D10,2026-11-24 09:30,Knee pain,Completed,1000
+A114,P039,D10,2026-11-24 09:30,Knee pain,Completed,1000
+A115,P007,D15,2026-11-24 09:30,Sleep problem,Completed,1000
+A116,P025,D07,2026-11-25 11:00,Rash evaluation,Completed,500
+A117,P021,D11,25/11/2026 14:30,Knee pain,Completed,700
+A118,P010,D01,2026-11-30 09:30,Fever,Cancelled,500
+A119,P029,D04,2026-12-02 11:30,ECG follow-up,Completed,1200
+A120,P018,D06,2026-12-08 10:30,Acne consultation,Completed,700
+A121,P18,D14,2026-12-09 09:00,Ear pain,Completed,600
+A122,P015,D08,2026-12-09 09:00,Vaccination consultation,Cancelled,600
+A123,P022,D03,2026-12-10 09:00,Blood pressure review,Completed,300
+A124,P008,D12,2026-12-10 11:00,Indigestion,Completed,900
+A125,P011,D15,2026-12-11 09:00,Sleep problem,Completed,1000
+A126,P019,D05,2026-12-12 09:00,Heart checkup,Completed,900
+A127,P020,D01,2026-12-12 11:00,Seasonal flu,completed,500
+A128,P003,D08,2026-12-16 09:00,Vaccination consultation,Completed,600
+A129,P039,D12,2026-12-17 11:00,Acidity,Scheduled,Rs 900
+A130,P014,D04,2026-12-18 14:00,ECG follow-up,Scheduled,1200
+A131,P002,D04,2026-12-19 15:30,Palpitations,Cancelled,1200
+A132,P037,D10,2026-12-21 11:00,Joint stiffness,Scheduled,1000
+A133,P014,D04,2026-12-21 15:30,Heart checkup,Scheduled,1200
+A134,P016,D03,2026-12-22 09:00,Blood pressure review,Cancelled,300
+A135,P018,D06,22/12/2026 14:30,Acne consultation,Scheduled,700
+A136,P009,D02,2026-12-24 10:30,Headache,Scheduled,400
+A137,P033,D15,2026-12-28 10:30,Sleep problem,Scheduled,1000
+A138,P005,D13,2026-12-29 11:30,Dizziness,Scheduled,1100
+A139,P017,D03,2026-12-29 15:30,Fever,Cancelled,300
+A140,P017,D14,2026-12-30 14:00,Sore throat,Scheduled,600
+A141,P035,D02,2027-01-08 14:00,General health checkup,Scheduled,400
+A142,P002,D11,2027-01-09 14:30,Knee pain,Scheduled,700
+A143,P036,D04,2027-01-11 09:30,Heart checkup,Scheduled,1200
+A144,P040,D11,2027-01-11 11:00,Joint stiffness,Scheduled,700
+A145,P015,D06,2027-01-11 15:00,Skin irritation,Scheduled,700
+A146,P015,D07,2027-01-13 09:30,Skin allergy,Scheduled,500
+A147,P003,D06,2027-01-13 15:00,Skin irritation,Scheduled,700
+A148,P019,D07,2027-01-13 15:30,Skin allergy,Scheduled,500
+A149,P003,D09,2027-01-14 15:30,Child fever,Scheduled,450
+A150,P025,D03,2027-01-16 11:00,Fever,Scheduled,300

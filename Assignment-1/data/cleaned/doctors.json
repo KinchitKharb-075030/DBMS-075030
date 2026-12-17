@@ -1,0 +1,107 @@
+[
+  {
+    "_id": "D01",
+    "name": "Dr. Rajesh Khanna",
+    "specialization": "General Physician",
+    "experience": 18,
+    "consultationFee": 500
+  },
+  {
+    "_id": "D02",
+    "name": "Dr. Sunita Verma",
+    "specialization": "General Physician",
+    "experience": 12,
+    "consultationFee": 400
+  },
+  {
+    "_id": "D03",
+    "name": "Dr. Imran Sheikh",
+    "specialization": "General Physician",
+    "experience": 6,
+    "consultationFee": 300
+  },
+  {
+    "_id": "D04",
+    "name": "Dr. Anil Mehra",
+    "specialization": "Cardiologist",
+    "experience": 22,
+    "consultationFee": 1200
+  },
+  {
+    "_id": "D05",
+    "name": "Dr. Priya Nair",
+    "specialization": "Cardiologist",
+    "experience": 9,
+    "consultationFee": 900
+  },
+  {
+    "_id": "D06",
+    "name": "Dr. Neha Kapoor",
+    "specialization": "Dermatologist",
+    "experience": 11,
+    "consultationFee": 700
+  },
+  {
+    "_id": "D07",
+    "name": "Dr. Rohit Malhotra",
+    "specialization": "Dermatologist",
+    "experience": 5,
+    "consultationFee": 500
+  },
+  {
+    "_id": "D08",
+    "name": "Dr. Kavita Iyer",
+    "specialization": "Pediatrician",
+    "experience": 15,
+    "consultationFee": 600
+  },
+  {
+    "_id": "D09",
+    "name": "Dr. Sanjay Gupta",
+    "specialization": "Pediatrician",
+    "experience": 8,
+    "consultationFee": 450
+  },
+  {
+    "_id": "D10",
+    "name": "Dr. Vikram Singh",
+    "specialization": "Orthopedic",
+    "experience": 20,
+    "consultationFee": 1000
+  },
+  {
+    "_id": "D11",
+    "name": "Dr. Aarti Deshmukh",
+    "specialization": "Orthopedic",
+    "experience": 7,
+    "consultationFee": 700
+  },
+  {
+    "_id": "D12",
+    "name": "Dr. Manoj Tiwari",
+    "specialization": "Gastroenterologist",
+    "experience": 14,
+    "consultationFee": 900
+  },
+  {
+    "_id": "D13",
+    "name": "Dr. Deepa Menon",
+    "specialization": "Neurologist",
+    "experience": 16,
+    "consultationFee": 1100
+  },
+  {
+    "_id": "D14",
+    "name": "Dr. Faisal Ahmed",
+    "specialization": "ENT",
+    "experience": 10,
+    "consultationFee": 600
+  },
+  {
+    "_id": "D15",
+    "name": "Dr. Pooja Bansal",
+    "specialization": "Psychiatrist",
+    "experience": 13,
+    "consultationFee": 1000
+  }
+]
